@@ -1,0 +1,1 @@
+Adding custom footer in order to test Azure Webhooks.
